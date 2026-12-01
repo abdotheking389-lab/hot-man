@@ -1,0 +1,116 @@
+# Simple workflow for deploying static content to GitHub Pages<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cristiano Ronaldo</title>
+ 
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+ 
+body{
+    font-family:Arial, sans-serif;
+    background:#0d1117;
+    color:white;
+    text-align:center;
+}
+ 
+header{
+    padding:60px 20px;
+    background:linear-gradient(135deg,#111,#222);
+}
+ 
+h1{
+    font-size:3rem;
+    color:#f5c542;
+}
+ 
+.subtitle{
+    margin-top:10px;
+    color:#ccc;
+}
+ 
+.container{
+    width:90%;
+    max-width:1000px;
+    margin:auto;
+    padding:40px 20px;
+}
+ 
+.card{
+    background:#161b22;
+    padding:25px;
+    border-radius:15px;
+    margin:20px 0;
+}
+ 
+img{
+    width:280px;
+    border-radius:20px;
+    margin:20px 0;
+}
+ 
+ul{
+    list-style:none;
+}
+ 
+li{
+    padding:8px;
+}
+ 
+footer{
+    background:#161b22;
+    padding:20px;
+    margin-top:30px;
+}
+</style>
+</head>
+ 
+<body>
+ 
+<header>
+    <h1>Cristiano Ronaldo</h1>
+    <p class="subtitle">Football Legend • Goal Machine • CR7</p>
+</header>
+ 
+<div class="container">
+ 
+    <img src="https://upload.wikimedia.org/wikipedia/commons/8/8c/Cristiano_Ronaldo_2018.jpg" alt="Cristiano Ronaldo">
+ 
+    <div class="card">
+        <h2>About Ronaldo</h2>
+        <br>
+        <p>
+            Cristiano Ronaldo is a Portuguese football player
+            and one of the greatest athletes in football history.
+            He has played for Sporting CP, Manchester United,
+            Real Madrid, Juventus and Al Nassr.
+        </p>
+    </div>
+ 
+    <div class="card">
+        <h2>Achievements</h2>
+        <br>
+ 
+        <ul>
+            <li>🏆 5 Ballon d'Or Awards</li>
+            <li>🏆 5 UEFA Champions League Titles</li>
+            <li>🏆 UEFA Euro 2016 Winner</li>
+            <li>🏆 UEFA Nations League Winner</li>
+            <li>⚽ More than 900 Career Goals</li>
+            <li>👑 Real Madrid All-Time Top Scorer</li>
+        </ul>
+    </div>
+ 
+</div>
+ 
+<footer>
+    © 2026 Cristiano Ronaldo Fan Website
+</footer>
+ 
+</body>
+</html>
